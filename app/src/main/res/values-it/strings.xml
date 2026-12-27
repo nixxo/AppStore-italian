@@ -7,7 +7,7 @@
     <string name="err_title_missing_dependency">Dipendenza mancante</string>
     <string name="msg_unable_to_download_pkg">Impossibile scaricare %1$s</string>
     <string name="menu_item_uninstall">Disinstalla</string>
-    <string name="pkg_status_pending_download">Download in corso</string>
+    <string name="pkg_status_pending_download">Download in attesa</string>
     <string name="menu_item_all_packages">Tutti i pacchetti</string>
     <string name="btn_copy">Copia</string>
     <string name="btn_update">Aggiornamento</string>
@@ -18,10 +18,10 @@
     <string name="snackbar_action_details">Dettagli</string>
     <string name="notif_auto_update_updated_package_text">Aggiornato %1$s alla versione %2$s</string>
     <string name="no_available_updates">Nessun aggiornamento disponibile</string>
-    <string name="pkg_status_downloading_update">Scaricamento dell\'aggiornamento: %1$d%% di %2$s</string>
+    <string name="pkg_status_downloading_update">Download dell\'aggiornamento: %1$d%% di %2$s</string>
     <string name="network_error_unknown_host_name">Impossibile risolvere il nome del server</string>
     <string name="msg_unable_to_install_pkg">Impossibile installare %1$s</string>
-    <string name="notif_ch_downloading_app">Scarica l\'app</string>
+    <string name="notif_ch_downloading_app">Scarica app</string>
     <string name="pkg_status_shared_library">Libreria condivisa, %1$s</string>
     <string name="err_msg_dependency_resolution_dep_not_installed">%1$s dipende da %2$s, che non è installata.</string>
     <string name="notif_ch_updates_available">Aggiornamenti disponibili</string>
@@ -29,7 +29,6 @@
     <string name="pkg_source_google">Google (mirror)</string>
     <plurals name="download_error_packages_busy">
         <item quantity="one">questo pacchetto è in fase di installazione su un altro utente</item>
-        <item quantity="many">uno o più di questi pacchetti sono in fase di installazione da parte di un altro utente</item>
         <item quantity="other">uno o più di questi pacchetti sono in fase di installazione da parte di un altro utente</item>
     </plurals>
     <string name="err_title_dep_is_installing">La dipendenza è in fase di installazione</string>
@@ -38,8 +37,8 @@
     <string name="notif_installation_failed">Installazione non riuscita</string>
     <string name="notif_ch_auto_update_updated_packages">App aggiornate</string>
     <string name="pkg_status_waiting_for_confirmation">In attesa di conferma</string>
-    <string name="notif_download_in_progress">Scaricamento dei file, %1$s a sinistra</string>
-    <string name="pkg_status_pending_install">In attesa di approvazione</string>
+    <string name="notif_download_in_progress">Download dei file, %1$s restante</string>
+    <string name="pkg_status_pending_install">In attesa</string>
     <string name="network_error_connection_timed_out">Il tempo di attesa per la connessione al server è scaduto</string>
     <string name="msg_unable_to_uninstall_pkg">Impossibile disinstallare %1$s</string>
     <string name="pkg_description">Descrizione</string>
@@ -49,11 +48,10 @@
     <string name="pkg_release_notes">Note di rilascio</string>
     <plurals name="number_of_updates">
         <item quantity="one">Aggiornamento %d</item>
-        <item quantity="many">Aggiornamenti %d</item>
         <item quantity="other">Aggiornamenti %d</item>
     </plurals>
     <string name="open_settings">Apri le impostazioni</string>
-    <string name="installer_error_version_downgrade">Su questo dispositivo è già installata una versione più recente del pacchetto</string>
+    <string name="installer_error_version_downgrade">una versione più recente del pacchetto è già installata su questo dispositivo</string>
     <string name="notif_ch_auto_update_confirmation_required">Conferma richiesta</string>
     <string name="menu_item_uninstall_updates">Disinstalla gli aggiornamenti</string>
     <string name="installation_failed">Installazione non riuscita</string>
@@ -64,7 +62,6 @@
     <string name="notif_auto_update_updated_package_title">App aggiornata</string>
     <plurals name="start_update_button">
         <item quantity="one">Aggiornamento</item>
-        <item quantity="many">Aggiorna tutto</item>
         <item quantity="other">Aggiorna tutto</item>
     </plurals>
     <string name="pkg_status_update_available">Aggiornamento disponibile (%1$s)</string>
@@ -77,40 +74,38 @@
     <string name="uninstall_failed">Disinstallazione non riuscita</string>
     <string name="pkg_status_disabled">Disabilitato</string>
     <string name="notification_permission_dialog_message">Concedi l\'autorizzazione alle notifiche per ricevere avvisi sugli aggiornamenti dell\'app e sullo stato del download e dell\'installazione.</string>
-    <string name="download_error_delta_base_apk_invalid">L\'aggiornamento delta non è andato a buon fine poiché il checksum dell\'app installata non corrisponde al valore previsto. Riprovando ad aggiornare l\'app, verrà scaricata l\'app completa, il che comporta un maggiore consumo di dati</string>
+    <string name="download_error_delta_base_apk_invalid">aggiornamento delta non andato a buon fine poiché il checksum dell\'app installata non corrisponde al valore previsto. Riprovando ad aggiornare l\'app, verrà scaricata l\'app completa, il che comporta un maggiore consumo di dati</string>
     <string name="release_channel_alpha">Alpha</string>
     <string name="pkg_source_mirror">Mirror</string>
     <string name="pkg_available_version">Versione disponibile</string>
     <string name="err_title_pkg_is_installing">Il pacchetto è in fase di installazione</string>
     <plurals name="cancel_plural">
         <item quantity="one">Annulla</item>
-        <item quantity="many">Annulla tutto</item>
         <item quantity="other">Annulla tutto</item>
     </plurals>
     <string name="settings">Impostazioni</string>
     <string name="notif_pkg_update_available_text">%1$s, versione %2$s</string>
     <string name="notif_text_pending_user_action_update">Conferma l\'aggiornamento di %1$s alla versione %2$s</string>
     <string name="main_screen_unable_to_fetch_app_list_initial">Impossibile recuperare l\'elenco delle app; scorri verso il basso per riprovare.</string>
-    <string name="installer_error_conflict">Il pacchetto è in conflitto con un altro pacchetto già installato su questo dispositivo</string>
+    <string name="installer_error_conflict">il pacchetto è in conflitto con un altro pacchetto già installato su questo dispositivo</string>
     <string name="err_msg_dependency_resolution_dep_missing_in_repo">%1$s dipende da %2$s, che non è presente nell\'elenco dei pacchetti disponibili.</string>
     <string name="notif_download_failed">Download non riuscito</string>
     <string name="btn_enable_package">Abilita</string>
     <string name="app_name">App Store</string>
-    <string name="pkg_status_downloading">Download: %1$d %% di %2$s</string>
+    <string name="pkg_status_downloading">In download: %1$d%% di %2$s</string>
     <string name="app_update_check_failed">Verifica aggiornamenti dell\'app non riuscita</string>
     <string name="notif_ch_auto_update_failed">Aggiornamento automatico non riuscito</string>
     <string name="err_msg_dependency_resolution_dep_disabled">%1$s dipende da %2$s, che è disabilitato.</string>
-    <string name="download_error_user_restriction">la politica di questo dispositivo impedisce l\'installazione dell\'app</string>
+    <string name="download_error_user_restriction"></string>
     <string name="pkg_dependencies">Dipendenze</string>
     <string name="notif_auto_update_all_up_to_date">Le app sono aggiornate</string>
     <plurals name="notif_pkg_updates_available_title">
         <item quantity="one">Aggiornamento disponibile, %1$s</item>
-        <item quantity="many">Aggiornamenti disponibili, %1$s</item>
         <item quantity="other">Aggiornamenti disponibili, %1$s</item>
     </plurals>
     <string name="btn_open">Apri</string>
     <string name="pkg_status_installed">Installata</string>
-    <string name="release_channel_beta">Versione beta</string>
+    <string name="release_channel_beta">Beta</string>
     <string name="notif_title_pending_user_action">Azione richiesta</string>
     <string name="error_details_prefix">Dettagli: \n</string>
 </resources>
