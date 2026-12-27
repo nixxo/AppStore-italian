@@ -96,7 +96,6 @@
     <string name="app_update_check_failed">Verifica aggiornamenti dell\'app non riuscita</string>
     <string name="notif_ch_auto_update_failed">Aggiornamento automatico non riuscito</string>
     <string name="err_msg_dependency_resolution_dep_disabled">%1$s dipende da %2$s, che è disabilitato.</string>
-    <string name="download_error_user_restriction"></string>
     <string name="pkg_dependencies">Dipendenze</string>
     <string name="notif_auto_update_all_up_to_date">Le app sono aggiornate</string>
     <plurals name="notif_pkg_updates_available_title">
