@@ -40,7 +40,7 @@ android {
     namespace = "app.grapheneos.apps"
 
     defaultConfig {
-        applicationId = "app.grapheneos.apps"
+        applicationId = "io.github.nixxo.gos.appstore"
         minSdk = 31
         targetSdk = 37
         versionCode = 37
@@ -65,10 +65,12 @@ android {
             if (useKeystoreProperties) {
                 signingConfig = signingConfigs.getByName("release")
             }
+            manifestPlaceholders["appName"] = "App Store IT"
         }
 
         getByName("debug") {
             applicationIdSuffix = ".debug"
+            manifestPlaceholders["appName"] = "App Store IT d"
         }
     }
 
@@ -78,7 +80,7 @@ android {
     }
 
     androidResources {
-        localeFilters += listOf("en")
+        localeFilters += listOf("en", "it")
     }
 
     packaging {
@@ -87,6 +89,20 @@ android {
             "org/bouncycastle/pqc/**.properties",
             "org/bouncycastle/x509/**.properties",
         ))
+    }
+}
+
+/*
+ * Localization fork versioning: inherit upstream versionCode and append the
+ * localization revision.
+ */
+android {
+    defaultConfig {
+        val upstreamVersion = requireNotNull(versionCode)
+        val modVersion = 1
+
+        versionCode = upstreamVersion * 100 + modVersion
+        versionName = "$upstreamVersion-it.$modVersion"
     }
 }
 
