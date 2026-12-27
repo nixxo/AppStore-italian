@@ -72,7 +72,7 @@
     <string name="pkg_source_grapheneos_build">Build di GrapheneOS</string>
     <string name="search">Cerca</string>
     <string name="uninstall_failed">Disinstallazione non riuscita</string>
-    <string name="pkg_status_disabled">Disabilitato</string>
+    <string name="pkg_status_disabled">Disabilitata</string>
     <string name="notification_permission_dialog_message">Concedi l\'autorizzazione alle notifiche per ricevere avvisi sugli aggiornamenti dell\'app e sullo stato del download e dell\'installazione.</string>
     <string name="download_error_delta_base_apk_invalid">aggiornamento delta non andato a buon fine poiché il checksum dell\'app installata non corrisponde al valore previsto. Riprovando ad aggiornare l\'app, verrà scaricata l\'app completa, il che comporta un maggiore consumo di dati</string>
     <string name="release_channel_alpha">Alpha</string>
@@ -95,7 +95,7 @@
     <string name="pkg_status_downloading">In download: %1$d%% di %2$s</string>
     <string name="app_update_check_failed">Verifica aggiornamenti dell\'app non riuscita</string>
     <string name="notif_ch_auto_update_failed">Aggiornamento automatico non riuscito</string>
-    <string name="err_msg_dependency_resolution_dep_disabled">%1$s dipende da %2$s, che è disabilitato.</string>
+    <string name="err_msg_dependency_resolution_dep_disabled">%1$s dipende da %2$s, che è disabilitata.</string>
     <string name="pkg_dependencies">Dipendenze</string>
     <string name="notif_auto_update_all_up_to_date">Le app sono aggiornate</string>
     <plurals name="notif_pkg_updates_available_title">
