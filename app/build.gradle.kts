@@ -99,7 +99,7 @@ android {
 android {
     defaultConfig {
         val upstreamVersion = requireNotNull(versionCode)
-        val modVersion = 2
+        val modVersion = 3
 
         versionCode = upstreamVersion * 100 + modVersion
         versionName = "$upstreamVersion-it.$modVersion"
