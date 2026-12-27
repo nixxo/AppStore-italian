@@ -6,16 +6,12 @@
     <string name="pref_key_background_update_check_interval" translatable="false">rescheduleTiming</string>
     <string name="pref_key_network_type_for_auto_update_job" translatable="false">seamlessUpdateNetworkType</string>
     <string name="pref_background_update_check_interval">Intervallo di verifica degli aggiornamenti</string>
-    <string name="pref_key_default_release_channel"></string>
     <string name="pref_always_allow_noCode_updates_summary_off">Consenti questi aggiornamenti solo se sono abilitati gli aggiornamenti automatici regolari</string>
     <string name="pref_background_update_check">Verifica la disponibilità di aggiornamenti</string>
-    <string name="pref_def_background_update_check_interval"></string>
     <string name="pref_background_update_check_summary_on">Verifica periodicamente la presenza di aggiornamenti in background</string>
     <string name="pref_always_allow_noCode_updates">Consenti sempre gli aggiornamenti automatici dei file di configurazione e delle risorse</string>
     <string name="pref_network_type_for_auto_updates">Tipo di rete consentito per gli aggiornamenti automatici</string>
     <string name="pref_auto_update_packages">Aggiornamento automatico app</string>
     <string name="pref_background_update_check_summary_off">Il controllo periodico degli aggiornamenti in background è disattivato</string>
     <string name="pref_always_allow_noCode_updates_summary_on">Consenti questi aggiornamenti anche se gli aggiornamenti automatici regolari sono disattivati</string>
-    <string name="pref_def_network_type_for_bg_update_job"></string>
-    <string name="pref_key_always_allow_nocode_updates"></string>
 </resources>
